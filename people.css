@@ -58,9 +58,9 @@ header p {
 }
 
 .lego-header {
-  background-color: #FFCF00;
-  color: #D01012;
-  border-bottom: 4px solid #D01012;
+  background-color: #D01012;
+  color: #FFFFFF;
+  border-bottom: 4px solid #FFCF00;
 }
 
 .mattel-header {
@@ -137,8 +137,16 @@ header p {
   color: #222222;
 }
 
-.leader-record strong {
-  color: #D01012;
+#lego-container {
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("legobg.jpg");
+}
+
+#mattel-container {
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("mattelbg.jpg");
 }
 
 @media (max-width: 850px) {
@@ -149,4 +157,50 @@ header p {
   header h1 {
     font-size: 32px;
   }
+}
+
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+
+
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+    background-color: #1a202c; 
+  
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("navbg.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: #cbd5e0;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 4px;
 }
