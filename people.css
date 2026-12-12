@@ -123,12 +123,11 @@ body {
   margin-bottom: 6px;
 }
 
-.leader-avatar {
+.leaderimage {
   width: 56px;
   height: 56px;
   border-radius: 50%;
   object-fit: cover;
-  flex-shrink: 0;
   background-color: #E2E8F0;
 }
 
