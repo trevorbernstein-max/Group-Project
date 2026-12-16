@@ -1,0 +1,144 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #222222;
+  line-height: 1.6;
+  background-color: #f4f5f8;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: #1a202c; 
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("navbg.png");
+    
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.navlinks {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.navlinks a {
+  color: #cbd5e0;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.pagetitlesection {
+  text-align: center;
+  margin: 44px auto 35px;
+  padding: 0 24px;
+}
+
+.people-title {
+  font-size: 46px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #1a202c;
+  margin-bottom: 6px;
+}
+
+.people-subtitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #4a5568;
+  text-transform: uppercase;
+}
+
+.cardcontainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 25px;
+  width: 96%;
+  margin: 35px auto 50px;
+}
+
+.comparisoncard {
+  background-color: #ffffff;
+  padding: 30px 18px;
+  border: 1px solid #e0e3e9;
+  border-radius: 13px;
+}
+
+.cardtitle {
+  text-align: center;
+  font-size: 21px;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 22px;
+}
+
+.comparisoncard-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.valueslego {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 8px;
+  border-right: 2px solid #e0e3e9;
+}
+
+.valuesmattel {
+  display: flex;
+  flex-direction: column;
+    text-align: center;
+  align-items: center; 
+  padding: 8px;
+}
+
+.valueslego h3 {
+  color: #e51b23;
+  font-size: 17px;
+  margin-bottom: 7px;
+}
+
+.valuesmattel h3 {
+  color: #d6a900;
+  font-size: 17px;
+  margin-bottom: 7px;
+}
+
+.valueslego p {
+  font-size: 25px;
+  font-weight: 800;
+  color: #1a202c;
+}
+
+.valuesmattel p {
+  font-size: 25px;
+  font-weight: 800;
+  color: #1a202c;
+}
+
+.valueslego h4 {
+  font-size: 12px;
+  font-weight: 600;
+  color: #777d91;
+}
+
+.valuesmattel h4 {
+  font-size: 12px;
+  font-weight: 600;
+  color: #777d91;
+}

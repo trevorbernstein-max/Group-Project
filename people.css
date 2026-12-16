@@ -233,3 +233,21 @@ body {
   padding: 8px 12px;
   border-radius: 4px;
 }
+
+#lego-logo {
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  position: absolute;
+  left: 2.5%;
+  top: 35%;
+}
+
+#mattel-logo {
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  position: absolute;
+  left: 77.5%;
+  top: 35%;
+}
