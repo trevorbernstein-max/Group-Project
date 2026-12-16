@@ -1,0 +1,235 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #222222;
+  background: linear-gradient(90deg, #fff0b6 0%, #F8F9FA 50%, #ffb2b2 100%);
+  line-height: 1.6;
+}
+
+
+.pagetitlesection {
+  text-align: center;
+  margin: 44px auto 12px;
+  padding: 0 24px;
+}
+
+.people-title {
+  font-size: 46px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #1A202C;
+  margin-bottom: 6px;
+}
+
+.people-subtitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #4A5568;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+
+.comparison-container {
+  max-width: 1240px;
+  margin: 36px auto 64px;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  align-items: stretch;
+}
+
+
+.company-column {
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+#lego-container {
+  background-image: 
+    linear-gradient(rgba(15, 23, 42, 0.58), rgba(15, 23, 42, 0.68)),
+    url("legobg.jpg");
+}
+
+#mattel-container {
+  background-image: 
+    linear-gradient(rgba(15, 23, 42, 0.58), rgba(15, 23, 42, 0.68)),
+    url("mattelbg.jpg");
+}
+
+
+.company-header {
+  padding: 24px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.lego-header {
+  background-color: #FFCF00;
+  color: #1A202C;
+  border-bottom: 4px solid #D01012;
+}
+
+.mattel-header {
+  background-color: #D01012;
+  color: #FFFFFF;
+  border-bottom: 4px solid #9E0B0D;
+}
+
+
+.leader-list {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.leadercard {
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+
+.leadercard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 6px;
+}
+
+.leaderimage {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #E2E8F0;
+}
+
+.leader-name {
+  font-size: 21px;
+  font-weight: 700;
+  margin-right: auto;
+}
+
+.leader-name a {
+  color: #1A202C;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+#lego-container .leader-name a:hover {
+  color: #B79500;
+  text-decoration: underline;
+}
+
+#mattel-container .leader-name a:hover {
+  color: #D01012;
+  text-decoration: underline;
+}
+
+.year-badge {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+#lego-container .year-badge {
+  background-color: #FFF3B0;
+  color: #7A5C00;
+  border: 1px solid #F5C400;
+}
+
+#mattel-container .year-badge {
+  background-color: #FFE5E5;
+  color: #9E0B0D;
+  border: 1px solid #F5A3A3;
+}
+
+.leader-role {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #555555;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.leader-record {
+  font-size: 15px;
+  color: #2D3748;
+  line-height: 1.65;
+}
+
+@media (max-width: 850px) {
+  .comparison-container {
+    grid-template-columns: 1fr;
+  }
+
+  .people-title {
+    font-size: 34px;
+  }
+
+  .people-subtitle {
+    font-size: 16px;
+  }
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: #1a202c; 
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("navbg.png");
+    
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.navlinks {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.navlinks a {
+  color: #cbd5e0;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
